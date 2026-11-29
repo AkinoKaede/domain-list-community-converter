@@ -6316,6 +6316,7 @@ HOST,roblox-poc.global.ssl.fastly.net,GEOLOCATION-!CN
 HOST,robloxcorp.s.llnwi.net,GEOLOCATION-!CN
 HOST-SUFFIX,snk-corp.co.jp,GEOLOCATION-!CN
 HOST-SUFFIX,snk-corp.info,GEOLOCATION-!CN
+HOST-SUFFIX,snkesports.com,GEOLOCATION-!CN
 HOST-SUFFIX,snkplaymore.info,GEOLOCATION-!CN
 HOST-SUFFIX,playartifact.com,GEOLOCATION-!CN
 HOST-SUFFIX,s.team,GEOLOCATION-!CN

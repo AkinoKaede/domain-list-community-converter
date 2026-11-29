@@ -51,4 +51,4 @@ HOST,ip.webmasterhome.cn,CATEGORY-IP-GEO-DETECT@CN
 HOST,ipv6test.wcode.net,CATEGORY-IP-GEO-DETECT@CN
 HOST,mip.chinaz.com,CATEGORY-IP-GEO-DETECT@CN
 HOST,v6test.ipgg.cn,CATEGORY-IP-GEO-DETECT@CN
-HOST-SUFFIX,whois.pconline.com.cn,CATEGORY-IP-GEO-DETECT@CN
+HOST,whois.pconline.com.cn,CATEGORY-IP-GEO-DETECT@CN

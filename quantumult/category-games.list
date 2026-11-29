@@ -819,6 +819,7 @@ HOST,roblox-poc.global.ssl.fastly.net,CATEGORY-GAMES
 HOST,robloxcorp.s.llnwi.net,CATEGORY-GAMES
 HOST-SUFFIX,snk-corp.co.jp,CATEGORY-GAMES
 HOST-SUFFIX,snk-corp.info,CATEGORY-GAMES
+HOST-SUFFIX,snkesports.com,CATEGORY-GAMES
 HOST-SUFFIX,snkplaymore.info,CATEGORY-GAMES
 HOST-SUFFIX,playartifact.com,CATEGORY-GAMES
 HOST-SUFFIX,s.team,CATEGORY-GAMES
