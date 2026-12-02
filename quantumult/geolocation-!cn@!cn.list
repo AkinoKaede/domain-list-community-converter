@@ -52,6 +52,7 @@ HOST-SUFFIX,alibabacloud.com.hk,GEOLOCATION-!CN@!CN
 HOST-SUFFIX,alibabacloud.com.my,GEOLOCATION-!CN@!CN
 HOST-SUFFIX,alibabacloud.com.sg,GEOLOCATION-!CN@!CN
 HOST-SUFFIX,alibabacloud.com.tw,GEOLOCATION-!CN@!CN
+HOST-SUFFIX,alibabacloudsso.com,GEOLOCATION-!CN@!CN
 HOST-SUFFIX,alicloud.com,GEOLOCATION-!CN@!CN
 HOST,alt1-mtalk.google.com,GEOLOCATION-!CN@!CN
 HOST,alt2-mtalk.google.com,GEOLOCATION-!CN@!CN

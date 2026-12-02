@@ -746,7 +746,8 @@ HOST-SUFFIX,me.com,APPLE
 HOST-SUFFIX,myicloud.net,APPLE
 HOST-SUFFIX,mylcloud.net,APPLE
 HOST-SUFFIX,wwwicloud.com,APPLE
-HOST,www-cdn.icloud.com.akadns.net,APPLE
+HOST-SUFFIX,icloud.com.akadns.net,APPLE
+HOST-SUFFIX,icloud.com.edgekey.net,APPLE
 HOST-SUFFIX,12diasdepresentesdeitunes.com,APPLE
 HOST-SUFFIX,12diasderegalosdeitunes.cl,APPLE
 HOST-SUFFIX,12diasderegalosdeitunes.co,APPLE
@@ -1526,10 +1527,14 @@ HOST-SUFFIX,xn--hxtr4rozx.xn--czr694b,APPLE
 HOST-SUFFIX,xn--kput3imi374g.xn--hxt814e,APPLE
 HOST-SUFFIX,xn--ohq11k7pl25iyo8a.cn,APPLE
 HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,APPLE
-HOST,apple.com.akadns.net,APPLE
-HOST,configuration-lb.ls-apple.com.akadns.net,APPLE
-HOST,push-apple.com.akadns.net,APPLE
+HOST-SUFFIX,apple-support.akadns.net,APPLE
+HOST-SUFFIX,apple.com.akadns.net,APPLE
+HOST-SUFFIX,apple.com.edgekey.net,APPLE
+HOST-SUFFIX,cdn-apple.com.akadns.net,APPLE
 HOST-SUFFIX,courier-push-apple.com.akadns.net,APPLE
+HOST-SUFFIX,ls-apple.com.akadns.net,APPLE
+HOST-SUFFIX,origin-apple.com.akadns.net,APPLE
+HOST-SUFFIX,push-apple.com.akadns.net,APPLE
 HOST-SUFFIX,captive.apple.com,APPLE
 HOST,amp-api-edge.apps.apple.com,APPLE
 HOST,amp-api-search-edge.apps.apple.com,APPLE

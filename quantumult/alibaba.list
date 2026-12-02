@@ -9,6 +9,7 @@ HOST-SUFFIX,alibabacloud.com.hk,ALIBABA
 HOST-SUFFIX,alibabacloud.com.my,ALIBABA
 HOST-SUFFIX,alibabacloud.com.sg,ALIBABA
 HOST-SUFFIX,alibabacloud.com.tw,ALIBABA
+HOST-SUFFIX,alibabacloudsso.com,ALIBABA
 HOST-SUFFIX,alicloud.com,ALIBABA
 HOST,account-cn.alibabacloud.com,ALIBABA
 HOST,api.alibabacloud.com,ALIBABA

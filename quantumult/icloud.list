@@ -52,4 +52,5 @@ HOST-SUFFIX,me.com,ICLOUD
 HOST-SUFFIX,myicloud.net,ICLOUD
 HOST-SUFFIX,mylcloud.net,ICLOUD
 HOST-SUFFIX,wwwicloud.com,ICLOUD
-HOST,www-cdn.icloud.com.akadns.net,ICLOUD
+HOST-SUFFIX,icloud.com.akadns.net,ICLOUD
+HOST-SUFFIX,icloud.com.edgekey.net,ICLOUD

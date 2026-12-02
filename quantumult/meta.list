@@ -517,6 +517,14 @@ HOST-SUFFIX,fbmessenger.com,META
 HOST-SUFFIX,m.me,META
 HOST-SUFFIX,messenger.com,META
 HOST-SUFFIX,nbabot.net,META
+HOST-SUFFIX,ai.meta.com,META
+HOST-SUFFIX,aidemos.meta.com,META
+HOST-SUFFIX,llama.com,META
+HOST-SUFFIX,meta.ai,META
+HOST-SUFFIX,metaaiusercontent.com,META
+HOST-SUFFIX,metaaivm.com,META
+HOST-SUFFIX,muse.ai,META
+HOST-SUFFIX,vibes.ai,META
 HOST-SUFFIX,binoculus.com,META
 HOST-SUFFIX,buyoculus.com,META
 HOST-SUFFIX,ocul.us,META
@@ -548,9 +556,4 @@ HOST-SUFFIX,whatsapp.org,META
 HOST-SUFFIX,whatsapp.tv,META
 HOST-SUFFIX,whatsappbrand.com,META
 HOST-SUFFIX,atmeta.com,META
-HOST-SUFFIX,llama.com,META
-HOST-SUFFIX,meta.ai,META
 HOST-SUFFIX,meta.com,META
-HOST-SUFFIX,metaaiusercontent.com,META
-HOST-SUFFIX,metaaivm.com,META
-HOST-SUFFIX,muse.ai,META
