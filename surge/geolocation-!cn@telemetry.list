@@ -3,6 +3,8 @@ DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN-SUFFIX,clickstream.sberbank.ru
@@ -10,6 +12,8 @@ DOMAIN-SUFFIX,paypalbeacon.com
 DOMAIN-SUFFIX,akstat.io
 DOMAIN-SUFFIX,cloudflareinsights-cn.com
 DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN,stats.avito.ru
 DOMAIN,sentry.ozon.ru
 DOMAIN,analytics-stage.wildberries.ru

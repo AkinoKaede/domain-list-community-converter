@@ -128,6 +128,8 @@ HOST-SUFFIX,oaistatsig.com,CATEGORY-AI-!CN
 HOST-SUFFIX,oaiusercontent.com,CATEGORY-AI-!CN
 HOST-SUFFIX,openai.com,CATEGORY-AI-!CN
 HOST-SUFFIX,openai.org,CATEGORY-AI-!CN
+HOST-SUFFIX,openaimerge.com,CATEGORY-AI-!CN
+HOST-SUFFIX,searchgpt.com,CATEGORY-AI-!CN
 HOST-SUFFIX,sora.com,CATEGORY-AI-!CN
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,CATEGORY-AI-!CN
 HOST,openaiapi-site.azureedge.net,CATEGORY-AI-!CN
@@ -137,6 +139,8 @@ HOST,openaicom.imgix.net,CATEGORY-AI-!CN
 HOST,openaicomproductionae4b.blob.core.windows.net,CATEGORY-AI-!CN
 HOST,production-openaicom-storage.azureedge.net,CATEGORY-AI-!CN
 HOST,browser-intake-datadoghq.com,CATEGORY-AI-!CN
+HOST,o207216.ingest.sentry.io,CATEGORY-AI-!CN
+HOST,o207216.ingest.us.sentry.io,CATEGORY-AI-!CN
 HOST,o33249.ingest.sentry.io,CATEGORY-AI-!CN
 HOST,o33249.ingest.us.sentry.io,CATEGORY-AI-!CN
 HOST,openai.qualtrics.com,CATEGORY-AI-!CN

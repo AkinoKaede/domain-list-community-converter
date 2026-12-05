@@ -130,6 +130,7 @@ HOST,roovza-launches.appsflyersdk.com,CATEGORY-CN-EXPAT@!CN
 HOST,roovza.inapps.appsflyersdk.com,CATEGORY-CN-EXPAT@!CN
 HOST,roovza.launches.appsflyersdk.com,CATEGORY-CN-EXPAT@!CN
 HOST,roovza.skadsdk.appsflyersdk.com,CATEGORY-CN-EXPAT@!CN
+HOST-SUFFIX,analytics.tiktok.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,byteglb.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,byteoversea.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,byteoversea.net,CATEGORY-CN-EXPAT@!CN
@@ -231,6 +232,7 @@ HOST-SUFFIX,sa-brazil-1.myhuaweicloud.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,tr-west-1.myhuaweicloud.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,us-east-1.myhuaweicloud.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,dbankcloud.ru,CATEGORY-CN-EXPAT@!CN
+HOST-SUFFIX,dt.dbankcloud.ru,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,gryphline.cn,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,gryphline.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,gryphline.com.cn,CATEGORY-CN-EXPAT@!CN
@@ -375,6 +377,7 @@ HOST-SUFFIX,tencent.com.hk,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,wetv.vip,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,wetvinfo.com,CATEGORY-CN-EXPAT@!CN
 HOST,wetv.qq.com,CATEGORY-CN-EXPAT@!CN
+HOST-SUFFIX,htrace.wetvinfo.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,vivoglobal.com,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,taptap.io,CATEGORY-CN-EXPAT@!CN
 HOST-SUFFIX,rednote.com,CATEGORY-CN-EXPAT@!CN

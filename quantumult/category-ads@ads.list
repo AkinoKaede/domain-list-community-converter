@@ -350,6 +350,8 @@ HOST-SUFFIX,iadmusicmatvideo.music.126.net,CATEGORY-ADS@ADS
 HOST-SUFFIX,sentry.music.163.com,CATEGORY-ADS@ADS
 HOST-SUFFIX,adsgram.ai,CATEGORY-ADS@ADS
 HOST,browser-intake-datadoghq.com,CATEGORY-ADS@ADS
+HOST,o207216.ingest.sentry.io,CATEGORY-ADS@ADS
+HOST,o207216.ingest.us.sentry.io,CATEGORY-ADS@ADS
 HOST,o33249.ingest.sentry.io,CATEGORY-ADS@ADS
 HOST,o33249.ingest.us.sentry.io,CATEGORY-ADS@ADS
 HOST,openai.qualtrics.com,CATEGORY-ADS@ADS
