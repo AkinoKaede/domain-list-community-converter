@@ -784,7 +784,14 @@ HOST-SUFFIX,qmniu.com,CN
 HOST-SUFFIX,quehu.com,CN
 HOST-SUFFIX,wtzw.com,CN
 HOST-SUFFIX,qingting.fm,CN
+HOST-SUFFIX,qingtingfm.com,CN
 HOST-SUFFIX,qtfm.cn,CN
+HOST-SUFFIX,ad-cdn.qingting.fm,CN
+HOST-SUFFIX,ad-cdn.qtfm.cn,CN
+HOST-SUFFIX,ad.qingting.fm,CN
+HOST-SUFFIX,ad.qtfm.cn,CN
+HOST-SUFFIX,adlaunch.qingting.fm,CN
+HOST-SUFFIX,adlaunch.qtfm.cn,CN
 HOST-SUFFIX,13a.com,CN
 HOST-SUFFIX,natfrp.com,CN
 HOST-SUFFIX,frp-air.com,CN
@@ -3368,8 +3375,6 @@ HOST-SUFFIX,tapnow.top,CN
 HOST-SUFFIX,qianwen.aliyun.com,CN
 HOST-SUFFIX,qianwen.com,CN
 HOST-SUFFIX,qianwenai.com,CN
-HOST-SUFFIX,qwen.ai,CN
-HOST-SUFFIX,qwenlm.ai,CN
 HOST-SUFFIX,tongyi.aliyun.com,CN
 HOST-SUFFIX,tongyi.com,CN
 HOST-SUFFIX,antafu.com,CN

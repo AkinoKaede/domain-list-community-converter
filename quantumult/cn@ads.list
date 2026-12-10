@@ -37,6 +37,12 @@ HOST-SUFFIX,apple.www.letv.com,CN@ADS
 HOST-SUFFIX,ark.letv.com,CN@ADS
 HOST-SUFFIX,dc.letv.com,CN@ADS
 HOST-SUFFIX,g3.letv.com,CN@ADS
+HOST-SUFFIX,ad-cdn.qingting.fm,CN@ADS
+HOST-SUFFIX,ad-cdn.qtfm.cn,CN@ADS
+HOST-SUFFIX,ad.qingting.fm,CN@ADS
+HOST-SUFFIX,ad.qtfm.cn,CN@ADS
+HOST-SUFFIX,adlaunch.qingting.fm,CN@ADS
+HOST-SUFFIX,adlaunch.qtfm.cn,CN@ADS
 HOST-SUFFIX,ads.service.kugou.com,CN@ADS
 HOST-SUFFIX,adserviceretry.kglink.cn,CN@ADS
 HOST-SUFFIX,adserviceretry.kugou.com,CN@ADS
