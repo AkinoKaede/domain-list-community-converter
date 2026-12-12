@@ -57,8 +57,11 @@ HOST-SUFFIX,generativelanguage.googleapis.com,CATEGORY-AI-!CN
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,CATEGORY-AI-!CN
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,CATEGORY-AI-!CN
 HOST,ai.google.dev,CATEGORY-AI-!CN
+HOST,alkalicore-pa.clients.google.com,CATEGORY-AI-!CN
 HOST,alkalicore-pa.clients6.google.com,CATEGORY-AI-!CN
+HOST,alkalimakersuite-pa.clients.google.com,CATEGORY-AI-!CN
 HOST,alkalimakersuite-pa.clients6.google.com,CATEGORY-AI-!CN
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,CATEGORY-AI-!CN
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,CATEGORY-AI-!CN
 HOST-SUFFIX,generativeai.google,CATEGORY-AI-!CN
 HOST-SUFFIX,makersuite.google.com,CATEGORY-AI-!CN
@@ -90,13 +93,17 @@ HOST-SUFFIX,labs.google.com,CATEGORY-AI-!CN
 HOST-SUFFIX,flow.google,CATEGORY-AI-!CN
 HOST-SUFFIX,flow.google.com,CATEGORY-AI-!CN
 HOST-SUFFIX,aisandbox-pa.googleapis.com,CATEGORY-AI-!CN
+HOST,aicode.clients.google.com,CATEGORY-AI-!CN
+HOST,aicode.clients6.google.com,CATEGORY-AI-!CN
 HOST-SUFFIX,aicode.googleapis.com,CATEGORY-AI-!CN
 HOST-SUFFIX,aida.googleapis.com,CATEGORY-AI-!CN
 HOST-SUFFIX,opal.google,CATEGORY-AI-!CN
 HOST-SUFFIX,opal.google.com,CATEGORY-AI-!CN
 HOST,antigravity-pa.googleapis.com,CATEGORY-AI-!CN
 HOST,antigravity.googleapis.com,CATEGORY-AI-!CN
+HOST,antigravity.static.usercontent.goog,CATEGORY-AI-!CN
 HOST-SUFFIX,antigravity.google,CATEGORY-AI-!CN
+HOST-SUFFIX,antigravity.google.com,CATEGORY-AI-!CN
 HOST-SUFFIX,antigravity-unleash.goog,CATEGORY-AI-!CN
 HOST-SUFFIX,stitch.withgoogle.com,CATEGORY-AI-!CN
 HOST-SUFFIX,gemma.ai,CATEGORY-AI-!CN
@@ -182,6 +189,7 @@ HOST-SUFFIX,typesafe.ai,CATEGORY-AI-!CN
 HOST-SUFFIX,kimi.ai,CATEGORY-AI-!CN
 HOST-SUFFIX,moonshot.ai,CATEGORY-AI-!CN
 HOST-SUFFIX,qwen.ai,CATEGORY-AI-!CN
+HOST-SUFFIX,qwen.com,CATEGORY-AI-!CN
 HOST-SUFFIX,qwenlm.ai,CATEGORY-AI-!CN
 HOST-SUFFIX,agentclientprotocol.com,CATEGORY-AI-!CN
 HOST-SUFFIX,anythingllm.com,CATEGORY-AI-!CN
