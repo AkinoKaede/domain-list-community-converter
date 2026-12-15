@@ -315,6 +315,7 @@ HOST-SUFFIX,googlevideo.com,GOOGLE
 HOST-SUFFIX,wide-youtube.l.google.com,GOOGLE
 HOST-SUFFIX,withyoutube.com,GOOGLE
 HOST-SUFFIX,youtu.be,GOOGLE
+HOST-SUFFIX,youtube-3rd-party.com,GOOGLE
 HOST-SUFFIX,youtube-nocookie.com,GOOGLE
 HOST-SUFFIX,youtube-ui.l.google.com,GOOGLE
 HOST-SUFFIX,youtube.ae,GOOGLE
@@ -995,6 +996,7 @@ HOST-SUFFIX,doubleclick-cn.net,GOOGLE
 HOST-SUFFIX,doubleclick.cn,GOOGLE
 HOST-SUFFIX,doubleclick.com,GOOGLE
 HOST-SUFFIX,doubleclick.net,GOOGLE
+HOST-SUFFIX,doubleclick.ne.jp,GOOGLE
 HOST-SUFFIX,fcmatch.google.com,GOOGLE
 HOST-SUFFIX,google-analytics-cn.com,GOOGLE
 HOST-SUFFIX,google-analytics.com,GOOGLE

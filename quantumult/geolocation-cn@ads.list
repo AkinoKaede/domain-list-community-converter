@@ -105,7 +105,6 @@ HOST-SUFFIX,dns.iqiyi.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,dns.qiyipic.iqiyi.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,doh.iqiyi.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,hdns.ksyun.com,GEOLOCATION-CN@ADS
-HOST-SUFFIX,kuaishou.httpdns.pro,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.meituan.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdnsmultiapivip.meituan.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdnsvip.meituan.com,GEOLOCATION-CN@ADS
@@ -119,6 +118,7 @@ HOST-SUFFIX,httpdns.ocloud.oppomobile.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,dns.weixin.qq.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,dns.weixin.qq.com.cn,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.kg.qq.com,GEOLOCATION-CN@ADS
+HOST-SUFFIX,httpdns.pro,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.ocloud.heytapmobi.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.push.heytapmobi.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,apidns.kwd.inkuai.com,GEOLOCATION-CN@ADS
@@ -132,7 +132,6 @@ HOST-SUFFIX,httpdns.cctv.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.danuoyi.tbcache.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.gslb.yy.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.kwd.inkuai.com,GEOLOCATION-CN@ADS
-HOST-SUFFIX,httpdns.pro,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.volcengineapi.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.yunxindns.com,GEOLOCATION-CN@ADS
 HOST-SUFFIX,httpdns.zhihu.com,GEOLOCATION-CN@ADS

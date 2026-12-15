@@ -201,6 +201,7 @@ HOST-SUFFIX,doubleclick-cn.net,CATEGORY-ADS
 HOST-SUFFIX,doubleclick.cn,CATEGORY-ADS
 HOST-SUFFIX,doubleclick.com,CATEGORY-ADS
 HOST-SUFFIX,doubleclick.net,CATEGORY-ADS
+HOST-SUFFIX,doubleclick.ne.jp,CATEGORY-ADS
 HOST-SUFFIX,fcmatch.google.com,CATEGORY-ADS
 HOST-SUFFIX,google-analytics-cn.com,CATEGORY-ADS
 HOST-SUFFIX,google-analytics.com,CATEGORY-ADS
@@ -616,7 +617,6 @@ HOST,report.ap.yandex-net.ru,CATEGORY-ADS
 HOST-SUFFIX,crash2.zhihu.com,CATEGORY-ADS
 HOST-SUFFIX,zhihu-web-analytics.zhihu.com,CATEGORY-ADS
 HOST-SUFFIX,syh.zybang.com,CATEGORY-ADS
-HOST-SUFFIX,51.la,CATEGORY-ADS
 HOST-SUFFIX,51y5.net,CATEGORY-ADS
 HOST-SUFFIX,a.adtng.com,CATEGORY-ADS
 HOST-SUFFIX,aaxads.com,CATEGORY-ADS
@@ -634,7 +634,6 @@ HOST-SUFFIX,cdn.banclip.com,CATEGORY-ADS
 HOST-SUFFIX,cfts1tifqr.com,CATEGORY-ADS
 HOST-SUFFIX,contentabc.com,CATEGORY-ADS
 HOST-SUFFIX,cretgate.com,CATEGORY-ADS
-HOST-SUFFIX,data.flurry.com,CATEGORY-ADS
 HOST-SUFFIX,decide.mixpanel.com,CATEGORY-ADS
 HOST-SUFFIX,emogi.com,CATEGORY-ADS
 HOST-SUFFIX,ero-advertising.com,CATEGORY-ADS

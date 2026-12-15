@@ -23,6 +23,7 @@ HOST-SUFFIX,lingxigames.com,ALIBABA
 HOST-SUFFIX,alibabadns.com,ALIBABA
 HOST-SUFFIX,alicdn.com,ALIBABA
 HOST-SUFFIX,alicloudapi.com,ALIBABA
+HOST-SUFFIX,alicloudccp.com,ALIBABA
 HOST-SUFFIX,alidayu.com,ALIBABA
 HOST-SUFFIX,alidns.com,ALIBABA
 HOST-SUFFIX,aligfwaf.com,ALIBABA
@@ -109,7 +110,6 @@ HOST-SUFFIX,atanx2.alicdn.com,ALIBABA
 HOST-SUFFIX,baichuan-sdk.alicdn.com,ALIBABA
 HOST-SUFFIX,nbsdk-baichuan.alicdn.com,ALIBABA
 HOST-SUFFIX,tce.alicdn.com,ALIBABA
-HOST-SUFFIX,alicloudccp.com,ALIBABA
 HOST-SUFFIX,alipan.com,ALIBABA
 HOST-SUFFIX,aliyundrive.cloud,ALIBABA
 HOST-SUFFIX,aliyundrive.com,ALIBABA

@@ -16,7 +16,6 @@ HOST-SUFFIX,dns.iqiyi.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,dns.qiyipic.iqiyi.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,doh.iqiyi.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,hdns.ksyun.com,CATEGORY-HTTPDNS-CN
-HOST-SUFFIX,kuaishou.httpdns.pro,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.meituan.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdnsmultiapivip.meituan.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdnsvip.meituan.com,CATEGORY-HTTPDNS-CN
@@ -30,6 +29,7 @@ HOST-SUFFIX,httpdns.ocloud.oppomobile.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,dns.weixin.qq.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,dns.weixin.qq.com.cn,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.kg.qq.com,CATEGORY-HTTPDNS-CN
+HOST-SUFFIX,httpdns.pro,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.ocloud.heytapmobi.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.push.heytapmobi.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,apidns.kwd.inkuai.com,CATEGORY-HTTPDNS-CN
@@ -43,7 +43,6 @@ HOST-SUFFIX,httpdns.cctv.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.danuoyi.tbcache.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.gslb.yy.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.kwd.inkuai.com,CATEGORY-HTTPDNS-CN
-HOST-SUFFIX,httpdns.pro,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.volcengineapi.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.yunxindns.com,CATEGORY-HTTPDNS-CN
 HOST-SUFFIX,httpdns.zhihu.com,CATEGORY-HTTPDNS-CN

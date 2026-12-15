@@ -105,7 +105,6 @@ HOST-SUFFIX,dns.iqiyi.com,CN@ADS
 HOST-SUFFIX,dns.qiyipic.iqiyi.com,CN@ADS
 HOST-SUFFIX,doh.iqiyi.com,CN@ADS
 HOST-SUFFIX,hdns.ksyun.com,CN@ADS
-HOST-SUFFIX,kuaishou.httpdns.pro,CN@ADS
 HOST-SUFFIX,httpdns.meituan.com,CN@ADS
 HOST-SUFFIX,httpdnsmultiapivip.meituan.com,CN@ADS
 HOST-SUFFIX,httpdnsvip.meituan.com,CN@ADS
@@ -119,6 +118,7 @@ HOST-SUFFIX,httpdns.ocloud.oppomobile.com,CN@ADS
 HOST-SUFFIX,dns.weixin.qq.com,CN@ADS
 HOST-SUFFIX,dns.weixin.qq.com.cn,CN@ADS
 HOST-SUFFIX,httpdns.kg.qq.com,CN@ADS
+HOST-SUFFIX,httpdns.pro,CN@ADS
 HOST-SUFFIX,httpdns.ocloud.heytapmobi.com,CN@ADS
 HOST-SUFFIX,httpdns.push.heytapmobi.com,CN@ADS
 HOST-SUFFIX,apidns.kwd.inkuai.com,CN@ADS
@@ -132,7 +132,6 @@ HOST-SUFFIX,httpdns.cctv.com,CN@ADS
 HOST-SUFFIX,httpdns.danuoyi.tbcache.com,CN@ADS
 HOST-SUFFIX,httpdns.gslb.yy.com,CN@ADS
 HOST-SUFFIX,httpdns.kwd.inkuai.com,CN@ADS
-HOST-SUFFIX,httpdns.pro,CN@ADS
 HOST-SUFFIX,httpdns.volcengineapi.com,CN@ADS
 HOST-SUFFIX,httpdns.yunxindns.com,CN@ADS
 HOST-SUFFIX,httpdns.zhihu.com,CN@ADS

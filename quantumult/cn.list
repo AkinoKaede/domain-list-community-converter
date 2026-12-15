@@ -1883,7 +1883,6 @@ HOST-SUFFIX,dns.iqiyi.com,CN
 HOST-SUFFIX,dns.qiyipic.iqiyi.com,CN
 HOST-SUFFIX,doh.iqiyi.com,CN
 HOST-SUFFIX,hdns.ksyun.com,CN
-HOST-SUFFIX,kuaishou.httpdns.pro,CN
 HOST-SUFFIX,httpdns.meituan.com,CN
 HOST-SUFFIX,httpdnsmultiapivip.meituan.com,CN
 HOST-SUFFIX,httpdnsvip.meituan.com,CN
@@ -1897,6 +1896,7 @@ HOST-SUFFIX,httpdns.ocloud.oppomobile.com,CN
 HOST-SUFFIX,dns.weixin.qq.com,CN
 HOST-SUFFIX,dns.weixin.qq.com.cn,CN
 HOST-SUFFIX,httpdns.kg.qq.com,CN
+HOST-SUFFIX,httpdns.pro,CN
 HOST-SUFFIX,httpdns.ocloud.heytapmobi.com,CN
 HOST-SUFFIX,httpdns.push.heytapmobi.com,CN
 HOST-SUFFIX,apidns.kwd.inkuai.com,CN
@@ -1910,7 +1910,6 @@ HOST-SUFFIX,httpdns.cctv.com,CN
 HOST-SUFFIX,httpdns.danuoyi.tbcache.com,CN
 HOST-SUFFIX,httpdns.gslb.yy.com,CN
 HOST-SUFFIX,httpdns.kwd.inkuai.com,CN
-HOST-SUFFIX,httpdns.pro,CN
 HOST-SUFFIX,httpdns.volcengineapi.com,CN
 HOST-SUFFIX,httpdns.yunxindns.com,CN
 HOST-SUFFIX,httpdns.zhihu.com,CN
@@ -3566,7 +3565,6 @@ HOST-SUFFIX,116cd.com,CN
 HOST-SUFFIX,116cd.net,CN
 HOST-SUFFIX,anxia.com,CN
 HOST-SUFFIX,sq.cc,CN
-HOST-SUFFIX,alicloudccp.com,CN
 HOST-SUFFIX,alipan.com,CN
 HOST-SUFFIX,aliyundrive.cloud,CN
 HOST-SUFFIX,aliyundrive.com,CN
@@ -4866,7 +4864,6 @@ HOST-SUFFIX,8264.com,CN
 HOST-SUFFIX,84399.com,CN
 HOST-SUFFIX,885.com,CN
 HOST-SUFFIX,8m2.net,CN
-HOST-SUFFIX,900.la,CN
 HOST-SUFFIX,900cha.com,CN
 HOST-SUFFIX,917.com,CN
 HOST-SUFFIX,91danji.com,CN
