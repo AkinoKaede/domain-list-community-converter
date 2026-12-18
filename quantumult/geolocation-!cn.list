@@ -6661,6 +6661,7 @@ HOST-SUFFIX,applemusicfestival.com,GEOLOCATION-!CN
 HOST-SUFFIX,musickit.net,GEOLOCATION-!CN
 HOST-SUFFIX,wwwapplemusic.com,GEOLOCATION-!CN
 HOST-SUFFIX,music.apple.com,GEOLOCATION-!CN
+HOST,amp-api-edge.media.apple.com,GEOLOCATION-!CN
 HOST,amp-api-edge.music.apple.com,GEOLOCATION-!CN
 HOST,amp-api.music.apple.com,GEOLOCATION-!CN
 HOST,js-cdn.music.apple.com,GEOLOCATION-!CN
@@ -7193,6 +7194,7 @@ HOST,play-edge.itunes.apple.com,GEOLOCATION-!CN
 HOST,play.itunes.apple.com,GEOLOCATION-!CN
 HOST,podcasts.itunes.apple.com,GEOLOCATION-!CN
 HOST,radio.itunes.apple.com,GEOLOCATION-!CN
+HOST,sandbox.itunes.apple.com,GEOLOCATION-!CN
 HOST,se-edge.itunes.apple.com,GEOLOCATION-!CN
 HOST,se2.itunes.apple.com,GEOLOCATION-!CN
 HOST,search.itunes.apple.com,GEOLOCATION-!CN

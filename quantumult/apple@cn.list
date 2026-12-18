@@ -12,6 +12,7 @@ HOST,cdn-cn3.apple-mapkit.com,APPLE@CN
 HOST,cdn-cn4.apple-mapkit.com,APPLE@CN
 HOST-SUFFIX,researchkit.cn,APPLE@CN
 HOST-SUFFIX,researchkit.com.cn,APPLE@CN
+HOST,amp-api-edge.media.apple.com,APPLE@CN
 HOST,amp-api-edge.music.apple.com,APPLE@CN
 HOST,amp-api.music.apple.com,APPLE@CN
 HOST,js-cdn.music.apple.com,APPLE@CN
@@ -78,6 +79,7 @@ HOST,play-edge.itunes.apple.com,APPLE@CN
 HOST,play.itunes.apple.com,APPLE@CN
 HOST,podcasts.itunes.apple.com,APPLE@CN
 HOST,radio.itunes.apple.com,APPLE@CN
+HOST,sandbox.itunes.apple.com,APPLE@CN
 HOST,se-edge.itunes.apple.com,APPLE@CN
 HOST,se2.itunes.apple.com,APPLE@CN
 HOST,search.itunes.apple.com,APPLE@CN

@@ -221,6 +221,7 @@ HOST-SUFFIX,steamchina.com,GEOLOCATION-!CN@CN
 HOST-SUFFIX,gstore.val.manlaxy.com,GEOLOCATION-!CN@CN
 HOST-SUFFIX,xboxlive.cn,GEOLOCATION-!CN@CN
 HOST-SUFFIX,yostar.cn,GEOLOCATION-!CN@CN
+HOST,amp-api-edge.media.apple.com,GEOLOCATION-!CN@CN
 HOST,amp-api-edge.music.apple.com,GEOLOCATION-!CN@CN
 HOST,amp-api.music.apple.com,GEOLOCATION-!CN@CN
 HOST,js-cdn.music.apple.com,GEOLOCATION-!CN@CN
@@ -266,6 +267,7 @@ HOST,play-edge.itunes.apple.com,GEOLOCATION-!CN@CN
 HOST,play.itunes.apple.com,GEOLOCATION-!CN@CN
 HOST,podcasts.itunes.apple.com,GEOLOCATION-!CN@CN
 HOST,radio.itunes.apple.com,GEOLOCATION-!CN@CN
+HOST,sandbox.itunes.apple.com,GEOLOCATION-!CN@CN
 HOST,se-edge.itunes.apple.com,GEOLOCATION-!CN@CN
 HOST,se2.itunes.apple.com,GEOLOCATION-!CN@CN
 HOST,search.itunes.apple.com,GEOLOCATION-!CN@CN

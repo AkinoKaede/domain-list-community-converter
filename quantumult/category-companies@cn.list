@@ -198,6 +198,7 @@ HOST,cdn-cn3.apple-mapkit.com,CATEGORY-COMPANIES@CN
 HOST,cdn-cn4.apple-mapkit.com,CATEGORY-COMPANIES@CN
 HOST-SUFFIX,researchkit.cn,CATEGORY-COMPANIES@CN
 HOST-SUFFIX,researchkit.com.cn,CATEGORY-COMPANIES@CN
+HOST,amp-api-edge.media.apple.com,CATEGORY-COMPANIES@CN
 HOST,amp-api-edge.music.apple.com,CATEGORY-COMPANIES@CN
 HOST,amp-api.music.apple.com,CATEGORY-COMPANIES@CN
 HOST,js-cdn.music.apple.com,CATEGORY-COMPANIES@CN
@@ -264,6 +265,7 @@ HOST,play-edge.itunes.apple.com,CATEGORY-COMPANIES@CN
 HOST,play.itunes.apple.com,CATEGORY-COMPANIES@CN
 HOST,podcasts.itunes.apple.com,CATEGORY-COMPANIES@CN
 HOST,radio.itunes.apple.com,CATEGORY-COMPANIES@CN
+HOST,sandbox.itunes.apple.com,CATEGORY-COMPANIES@CN
 HOST,se-edge.itunes.apple.com,CATEGORY-COMPANIES@CN
 HOST,se2.itunes.apple.com,CATEGORY-COMPANIES@CN
 HOST,search.itunes.apple.com,CATEGORY-COMPANIES@CN

@@ -9,6 +9,7 @@ HOST-SUFFIX,applemusicfestival.com,APPLE-MUSIC
 HOST-SUFFIX,musickit.net,APPLE-MUSIC
 HOST-SUFFIX,wwwapplemusic.com,APPLE-MUSIC
 HOST-SUFFIX,music.apple.com,APPLE-MUSIC
+HOST,amp-api-edge.media.apple.com,APPLE-MUSIC
 HOST,amp-api-edge.music.apple.com,APPLE-MUSIC
 HOST,amp-api.music.apple.com,APPLE-MUSIC
 HOST,js-cdn.music.apple.com,APPLE-MUSIC

@@ -1779,6 +1779,7 @@ HOST-SUFFIX,applemusicfestival.com,CATEGORY-COMPANIES
 HOST-SUFFIX,musickit.net,CATEGORY-COMPANIES
 HOST-SUFFIX,wwwapplemusic.com,CATEGORY-COMPANIES
 HOST-SUFFIX,music.apple.com,CATEGORY-COMPANIES
+HOST,amp-api-edge.media.apple.com,CATEGORY-COMPANIES
 HOST,amp-api-edge.music.apple.com,CATEGORY-COMPANIES
 HOST,amp-api.music.apple.com,CATEGORY-COMPANIES
 HOST,js-cdn.music.apple.com,CATEGORY-COMPANIES
@@ -2554,6 +2555,7 @@ HOST,play-edge.itunes.apple.com,CATEGORY-COMPANIES
 HOST,play.itunes.apple.com,CATEGORY-COMPANIES
 HOST,podcasts.itunes.apple.com,CATEGORY-COMPANIES
 HOST,radio.itunes.apple.com,CATEGORY-COMPANIES
+HOST,sandbox.itunes.apple.com,CATEGORY-COMPANIES
 HOST,se-edge.itunes.apple.com,CATEGORY-COMPANIES
 HOST,se2.itunes.apple.com,CATEGORY-COMPANIES
 HOST,search.itunes.apple.com,CATEGORY-COMPANIES
