@@ -6,9 +6,12 @@ HOST-SUFFIX,now.sh,VERCEL
 HOST-SUFFIX,skills.sh,VERCEL
 HOST-SUFFIX,static.fun,VERCEL
 HOST-SUFFIX,title.sh,VERCEL
+HOST-SUFFIX,turborepo.dev,VERCEL
 HOST-SUFFIX,turborepo.org,VERCEL
 HOST-SUFFIX,vercel-dns.com,VERCEL
+HOST-SUFFIX,vercel-insights.com,VERCEL
 HOST-SUFFIX,vercel-status.com,VERCEL
+HOST-SUFFIX,vercel-storage.com,VERCEL
 HOST-SUFFIX,vercel.app,VERCEL
 HOST-SUFFIX,vercel.blog,VERCEL
 HOST-SUFFIX,vercel.com,VERCEL
@@ -25,3 +28,5 @@ HOST-SUFFIX,zeit-world.org,VERCEL
 HOST-SUFFIX,zeit.co,VERCEL
 HOST-SUFFIX,zeit.sh,VERCEL
 HOST-SUFFIX,zeitworld.com,VERCEL
+HOST-SUFFIX,v0.app,VERCEL
+HOST-SUFFIX,v0.com,VERCEL

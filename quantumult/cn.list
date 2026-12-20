@@ -3364,6 +3364,8 @@ HOST-SUFFIX,trae.com.cn,CN
 HOST-SUFFIX,trae.guru,CN
 HOST-SUFFIX,yoma.cn,CN
 HOST-SUFFIX,miaibox.com,CN
+HOST-SUFFIX,mimo.mi.com,CN
+HOST-SUFFIX,mimo.xiaomi.com,CN
 HOST-SUFFIX,xiaoaiassist.com,CN
 HOST-SUFFIX,xiaomimimo.com,CN
 HOST-SUFFIX,liblib.art,CN
@@ -3383,10 +3385,11 @@ HOST-SUFFIX,aorizon.cn,CN
 HOST-SUFFIX,happyhorse.cn,CN
 HOST-SUFFIX,happyshrimp.cn,CN
 HOST-SUFFIX,sleeplesshorizon.cn,CN
-HOST-SUFFIX,yiyan.baidu.com,CN
+HOST-SUFFIX,wenxin.baidu.com,CN
 HOST-SUFFIX,dumate.cn,CN
 HOST-SUFFIX,appmiaoda.com,CN
 HOST-SUFFIX,miaoda.cn,CN
+HOST-SUFFIX,faxingbao.com,CN
 HOST-SUFFIX,mcpworld.com,CN
 HOST-SUFFIX,tiangong.cn,CN
 HOST-SUFFIX,bigmodel.cn,CN
@@ -3407,6 +3410,7 @@ HOST-SUFFIX,codebuddy.cn,CN
 HOST-SUFFIX,workbuddy.cn,CN
 HOST-SUFFIX,workbuddy.host,CN
 HOST-SUFFIX,hunyuan.tencent.com,CN
+HOST-SUFFIX,marvis.qq.com,CN
 HOST-SUFFIX,yuanbao.tencent.com,CN
 HOST-SUFFIX,yuanqi.tencent.com,CN
 HOST-SUFFIX,baichuan-ai.com,CN
@@ -3417,7 +3421,6 @@ HOST-SUFFIX,n.cn,CN
 HOST-SUFFIX,namiso.com,CN
 HOST,ai.zhaomi.cn,CN
 HOST-SUFFIX,miaoyanai.com,CN
-HOST-SUFFIX,faxingbao.com,CN
 HOST-SUFFIX,kechuangai.com,CN
 HOST-SUFFIX,kling-ai.com,CN
 HOST-SUFFIX,klingai.com,CN
@@ -3447,6 +3450,10 @@ HOST-SUFFIX,favonis.cloud,CN
 HOST-SUFFIX,favonis.com,CN
 HOST-SUFFIX,favonis.space,CN
 HOST-SUFFIX,ai-indeed.com,CN
+HOST-SUFFIX,stepfun.com,CN
+HOST-SUFFIX,hivoice.cn,CN
+HOST-SUFFIX,unisound.com,CN
+HOST-SUFFIX,yunzhisheng.cn,CN
 HOST-SUFFIX,asklink.com,CN
 HOST-SUFFIX,easytier.cn,CN
 HOST-SUFFIX,feihengip.com,CN
