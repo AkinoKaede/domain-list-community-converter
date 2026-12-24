@@ -260,3 +260,10 @@ HOST,tracker.zum.bi,CATEGORY-PUBLIC-TRACKER
 HOST,ttk2.nbaonlineservice.com,CATEGORY-PUBLIC-TRACKER
 HOST,udp-tracker.shittyurl.org,CATEGORY-PUBLIC-TRACKER
 HOST,xtremewrestlingtorrents.net,CATEGORY-PUBLIC-TRACKER
+HOST,dht.ftorrent.com,CATEGORY-PUBLIC-TRACKER
+HOST,dht.libtorrent.org,CATEGORY-PUBLIC-TRACKER
+HOST,dht.transmissionbt.com,CATEGORY-PUBLIC-TRACKER
+HOST,dht.wifi.pps.univ-paris-diderot.fr,CATEGORY-PUBLIC-TRACKER
+HOST,router.bittorrent.com,CATEGORY-PUBLIC-TRACKER
+HOST,router.bt.ouinet.work,CATEGORY-PUBLIC-TRACKER
+HOST,router.utorrent.com,CATEGORY-PUBLIC-TRACKER
