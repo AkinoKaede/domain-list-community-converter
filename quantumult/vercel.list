@@ -8,6 +8,7 @@ HOST-SUFFIX,static.fun,VERCEL
 HOST-SUFFIX,title.sh,VERCEL
 HOST-SUFFIX,turborepo.dev,VERCEL
 HOST-SUFFIX,turborepo.org,VERCEL
+HOST-SUFFIX,vercel-analytics.com,VERCEL
 HOST-SUFFIX,vercel-dns.com,VERCEL
 HOST-SUFFIX,vercel-insights.com,VERCEL
 HOST-SUFFIX,vercel-status.com,VERCEL
@@ -17,6 +18,7 @@ HOST-SUFFIX,vercel.blog,VERCEL
 HOST-SUFFIX,vercel.com,VERCEL
 HOST-SUFFIX,vercel.dev,VERCEL
 HOST-SUFFIX,vercel.events,VERCEL
+HOST-SUFFIX,vercel.link,VERCEL
 HOST-SUFFIX,vercel.live,VERCEL
 HOST-SUFFIX,vercel.pub,VERCEL
 HOST-SUFFIX,vercel.sh,VERCEL
