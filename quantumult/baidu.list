@@ -1,5 +1,6 @@
 HOST-SUFFIX,baidu,BAIDU
 HOST-SUFFIX,91.com,BAIDU
+HOST-SUFFIX,aipage.cn,BAIDU
 HOST-SUFFIX,aipage.com,BAIDU
 HOST-SUFFIX,antpcdn.com,BAIDU
 HOST-SUFFIX,apollo.auto,BAIDU
@@ -15,6 +16,7 @@ HOST-SUFFIX,baidubcr.com,BAIDU
 HOST-SUFFIX,baiducontent.com,BAIDU
 HOST-SUFFIX,baidupcs.com,BAIDU
 HOST-SUFFIX,baidustatic.com,BAIDU
+HOST-SUFFIX,baiduyijian.com,BAIDU
 HOST-SUFFIX,baiduyuncdn.cn,BAIDU
 HOST-SUFFIX,baiduyuncdn.com,BAIDU
 HOST-SUFFIX,baiduyuncdn.net,BAIDU
@@ -24,6 +26,7 @@ HOST-SUFFIX,bce-cdn.cn,BAIDU
 HOST-SUFFIX,bce-cdn.com,BAIDU
 HOST-SUFFIX,bce-cdn.net,BAIDU
 HOST-SUFFIX,bcebos.com,BAIDU
+HOST-SUFFIX,bcehost.com,BAIDU
 HOST-SUFFIX,bcelive.com,BAIDU
 HOST-SUFFIX,bdcloudapi.com,BAIDU
 HOST-SUFFIX,bdimg.com,BAIDU
@@ -36,6 +39,7 @@ HOST-SUFFIX,bdydns.cn,BAIDU
 HOST-SUFFIX,bdydns.com,BAIDU
 HOST-SUFFIX,bdydns.net,BAIDU
 HOST-SUFFIX,chuanke.com,BAIDU
+HOST-SUFFIX,cysuo.com,BAIDU
 HOST-SUFFIX,dlnel.com,BAIDU
 HOST-SUFFIX,dlnel.org,BAIDU
 HOST-SUFFIX,duapp.com,BAIDU

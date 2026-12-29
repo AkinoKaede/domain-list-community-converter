@@ -29,6 +29,7 @@ HOST,appsgenaiserver-pa.clients.google.com,GOOGLE-DEEPMIND
 HOST,appsgenaiserver-pa.clients6.google.com,GOOGLE-DEEPMIND
 HOST,appsgenaiserver-pa.googleapis.com,GOOGLE-DEEPMIND
 HOST-SUFFIX,g.ai,GOOGLE-DEEPMIND
+HOST-SUFFIX,google.ai,GOOGLE-DEEPMIND
 HOST,cloudaicompanion.googleapis.com,GOOGLE-DEEPMIND
 HOST,cloudcode-pa.googleapis.com,GOOGLE-DEEPMIND
 HOST,daily-cloudcode-pa.googleapis.com,GOOGLE-DEEPMIND
@@ -58,4 +59,6 @@ HOST-SUFFIX,labs.google.com,GOOGLE-DEEPMIND
 HOST,aisandbox-pa.googleapis.com,GOOGLE-DEEPMIND
 HOST-SUFFIX,opal.google,GOOGLE-DEEPMIND
 HOST-SUFFIX,opal.google.com,GOOGLE-DEEPMIND
+HOST-SUFFIX,stitch.google.com,GOOGLE-DEEPMIND
 HOST-SUFFIX,stitch.withgoogle.com,GOOGLE-DEEPMIND
+HOST,stitch.googleapis.com,GOOGLE-DEEPMIND

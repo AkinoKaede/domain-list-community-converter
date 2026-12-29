@@ -29,6 +29,7 @@ DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,google.ai
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
@@ -58,4 +59,6 @@ DOMAIN-SUFFIX,labs.google.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN,stitch.googleapis.com

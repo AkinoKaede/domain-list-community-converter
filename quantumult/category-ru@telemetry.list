@@ -22,6 +22,7 @@ HOST,stats.dahlmessenger.com,CATEGORY-RU@TELEMETRY
 HOST,stats.dev.telega.info,CATEGORY-RU@TELEMETRY
 HOST,stats.rustore.ru,CATEGORY-RU@TELEMETRY
 HOST,stats.telega.info,CATEGORY-RU@TELEMETRY
+HOST-SUFFIX,tns-counter.ru,CATEGORY-RU@TELEMETRY
 HOST,sentry.mindbox.ru,CATEGORY-RU@TELEMETRY
 HOST,sentry.popmechanic.ru,CATEGORY-RU@TELEMETRY
 HOST-SUFFIX,clickstream.sberbank.ru,CATEGORY-RU@TELEMETRY
@@ -29,6 +30,7 @@ HOST,error-tracking.megamarket.tech,CATEGORY-RU@TELEMETRY
 HOST,metrics.21-school.ru,CATEGORY-RU@TELEMETRY
 HOST,sentry.sberauto.com,CATEGORY-RU@TELEMETRY
 HOST,tracing-http.megamarket.tech,CATEGORY-RU@TELEMETRY
+HOST-SUFFIX,yadro.ru,CATEGORY-RU@TELEMETRY
 HOST-SUFFIX,appmetrica.yandex.com,CATEGORY-RU@TELEMETRY
 HOST-SUFFIX,appmetrica.yandex.net,CATEGORY-RU@TELEMETRY
 HOST-SUFFIX,appmetrica.yandex.ru,CATEGORY-RU@TELEMETRY

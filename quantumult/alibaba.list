@@ -101,6 +101,8 @@ HOST-SUFFIX,oss-me-east-1.aliyuncs.com,ALIBABA
 HOST-SUFFIX,oss-us-east-1.aliyuncs.com,ALIBABA
 HOST-SUFFIX,oss-us-west-1.aliyuncs.com,ALIBABA
 HOST-SUFFIX,registry.aliyuncs.com,ALIBABA
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,ALIBABA
+HOST-SUFFIX,dashscope.aliyuncs.com,ALIBABA
 HOST-SUFFIX,acjs.aliyun.com,ALIBABA
 HOST-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com,ALIBABA
 HOST-SUFFIX,adash.man.aliyuncs.com,ALIBABA

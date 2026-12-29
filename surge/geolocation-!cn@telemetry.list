@@ -27,6 +27,7 @@ DOMAIN,sentry.ppy.sh
 DOMAIN,disney.my.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
 DOMAIN-SUFFIX,log.dzen.ru
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,stats.vk-portal.net
 DOMAIN-SUFFIX,collector.xhamster.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
@@ -57,9 +58,7 @@ DOMAIN,stats.dahlmessenger.com
 DOMAIN,stats.dev.telega.info
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,browser.events.data.msn.cn
 DOMAIN-SUFFIX,browser.events.data.msn.com
 DOMAIN-SUFFIX,applicationinsights.io

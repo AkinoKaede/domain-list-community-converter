@@ -27,6 +27,7 @@ HOST,sentry.ppy.sh,GEOLOCATION-!CN@TELEMETRY
 HOST,disney.my.sentry.io,GEOLOCATION-!CN@TELEMETRY
 HOST,o4504926511693824.ingest.sentry.io,GEOLOCATION-!CN@TELEMETRY
 HOST-SUFFIX,log.dzen.ru,GEOLOCATION-!CN@TELEMETRY
+HOST,o30969.ingest.us.sentry.io,GEOLOCATION-!CN@TELEMETRY
 HOST,stats.vk-portal.net,GEOLOCATION-!CN@TELEMETRY
 HOST-SUFFIX,collector.xhamster.com,GEOLOCATION-!CN@TELEMETRY
 HOST,crashlyticsreports-pa.googleapis.com,GEOLOCATION-!CN@TELEMETRY
@@ -57,9 +58,7 @@ HOST,stats.dahlmessenger.com,GEOLOCATION-!CN@TELEMETRY
 HOST,stats.dev.telega.info,GEOLOCATION-!CN@TELEMETRY
 HOST,stats.rustore.ru,GEOLOCATION-!CN@TELEMETRY
 HOST,stats.telega.info,GEOLOCATION-!CN@TELEMETRY
-HOST-SUFFIX,in.applicationinsights.azure.com,GEOLOCATION-!CN@TELEMETRY
-HOST,dc.applicationinsights.azure.com,GEOLOCATION-!CN@TELEMETRY
-HOST,live.applicationinsights.azure.com,GEOLOCATION-!CN@TELEMETRY
+HOST-SUFFIX,applicationinsights.azure.com,GEOLOCATION-!CN@TELEMETRY
 HOST-SUFFIX,browser.events.data.msn.cn,GEOLOCATION-!CN@TELEMETRY
 HOST-SUFFIX,browser.events.data.msn.com,GEOLOCATION-!CN@TELEMETRY
 HOST-SUFFIX,applicationinsights.io,GEOLOCATION-!CN@TELEMETRY

@@ -975,6 +975,17 @@ HOST-SUFFIX,51zmt.top,CN
 HOST-SUFFIX,6.cn,CN
 HOST-SUFFIX,6rooms.com,CN
 HOST-SUFFIX,xiu123.cn,CN
+HOST-SUFFIX,allsaints.group,CN
+HOST-SUFFIX,allsaints.site,CN
+HOST-SUFFIX,allsaints.tv,CN
+HOST-SUFFIX,allsaintsapp.cn,CN
+HOST-SUFFIX,allsaintsm.com,CN
+HOST-SUFFIX,allsaintsmusic.com,CN
+HOST-SUFFIX,asofme.cn,CN
+HOST-SUFFIX,asofme.com,CN
+HOST-SUFFIX,asofone.cn,CN
+HOST-SUFFIX,asofone.com,CN
+HOST-SUFFIX,asofone.xyz,CN
 HOST-SUFFIX,anitabi.cn,CN
 HOST-SUFFIX,b612kaji.com,CN
 HOST-SUFFIX,kajicam.com,CN
@@ -2718,6 +2729,7 @@ HOST-SUFFIX,zmn.cn,CN
 HOST-SUFFIX,yaduo.com,CN
 HOST-SUFFIX,zhuge.com,CN
 HOST-SUFFIX,ziniao.com,CN
+HOST-SUFFIX,zjxingyun.xin,CN
 HOST-SUFFIX,b3log.org,CN
 HOST-SUFFIX,b3logfile.com,CN
 HOST-SUFFIX,hacpai.com,CN
@@ -2839,6 +2851,7 @@ HOST-SUFFIX,mil.cn,CN
 HOST-SUFFIX,96225.com,CN
 HOST-SUFFIX,acftu.org,CN
 HOST-SUFFIX,bigdatacq.com,CN
+HOST-SUFFIX,cddyjy.com,CN
 HOST-SUFFIX,cgigc.com.cn,CN
 HOST-SUFFIX,chinacdc.cn,CN
 HOST-SUFFIX,cma.cn,CN
@@ -3340,6 +3353,7 @@ HOST-SUFFIX,building.fun,CN
 HOST-SUFFIX,instreet.com,CN
 HOST-SUFFIX,doubao-dev.com,CN
 HOST-SUFFIX,doubao.com,CN
+HOST-SUFFIX,doubao.link,CN
 HOST-SUFFIX,doubaoapps.com,CN
 HOST-SUFFIX,doubaocdn.com,CN
 HOST-SUFFIX,hi-butterfly.cn,CN
@@ -3377,6 +3391,7 @@ HOST-SUFFIX,tapnow.top,CN
 HOST-SUFFIX,qianwen.aliyun.com,CN
 HOST-SUFFIX,qianwen.com,CN
 HOST-SUFFIX,qianwenai.com,CN
+HOST-SUFFIX,qianwenaiapi.com,CN
 HOST-SUFFIX,tongyi.aliyun.com,CN
 HOST-SUFFIX,tongyi.com,CN
 HOST-SUFFIX,antafu.com,CN
@@ -3385,7 +3400,10 @@ HOST-SUFFIX,aorizon.cn,CN
 HOST-SUFFIX,happyhorse.cn,CN
 HOST-SUFFIX,happyshrimp.cn,CN
 HOST-SUFFIX,sleeplesshorizon.cn,CN
+HOST-SUFFIX,modelscope.cn,CN
+HOST-SUFFIX,chat.baidu.com,CN
 HOST-SUFFIX,wenxin.baidu.com,CN
+HOST-SUFFIX,yiyan.baidu.com,CN
 HOST-SUFFIX,dumate.cn,CN
 HOST-SUFFIX,appmiaoda.com,CN
 HOST-SUFFIX,miaoda.cn,CN
@@ -3401,6 +3419,7 @@ HOST-SUFFIX,kimi.com,CN
 HOST-SUFFIX,moonshot.cn,CN
 HOST-SUFFIX,xinghuo.xfyun.cn,CN
 HOST-SUFFIX,hailuoai.com,CN
+HOST-SUFFIX,minimax.cn,CN
 HOST-SUFFIX,minimaxi.com,CN
 HOST-SUFFIX,xingyeai.com,CN
 HOST-SUFFIX,chatterfly.cn,CN
@@ -3454,6 +3473,7 @@ HOST-SUFFIX,stepfun.com,CN
 HOST-SUFFIX,hivoice.cn,CN
 HOST-SUFFIX,unisound.com,CN
 HOST-SUFFIX,yunzhisheng.cn,CN
+HOST-SUFFIX,siliconflow.cn,CN
 HOST-SUFFIX,asklink.com,CN
 HOST-SUFFIX,easytier.cn,CN
 HOST-SUFFIX,feihengip.com,CN
@@ -3850,6 +3870,7 @@ HOST-SUFFIX,zhipin.com,CN
 HOST-SUFFIX,caoliao.net,CN
 HOST-SUFFIX,clewm.net,CN
 HOST-SUFFIX,cli.im,CN
+HOST-SUFFIX,cgsan.com,CN
 HOST-SUFFIX,choiceform.com,CN
 HOST-SUFFIX,chuimg.com,CN
 HOST-SUFFIX,xiachufang.com,CN
@@ -4019,6 +4040,7 @@ HOST-SUFFIX,emoriko.com,CN
 HOST-SUFFIX,sukasuka.cn,CN
 HOST-SUFFIX,baidu,CN
 HOST-SUFFIX,91.com,CN
+HOST-SUFFIX,aipage.cn,CN
 HOST-SUFFIX,aipage.com,CN
 HOST-SUFFIX,antpcdn.com,CN
 HOST-SUFFIX,apollo.auto,CN
@@ -4034,6 +4056,7 @@ HOST-SUFFIX,baidubcr.com,CN
 HOST-SUFFIX,baiducontent.com,CN
 HOST-SUFFIX,baidupcs.com,CN
 HOST-SUFFIX,baidustatic.com,CN
+HOST-SUFFIX,baiduyijian.com,CN
 HOST-SUFFIX,baiduyuncdn.cn,CN
 HOST-SUFFIX,baiduyuncdn.com,CN
 HOST-SUFFIX,baiduyuncdn.net,CN
@@ -4043,6 +4066,7 @@ HOST-SUFFIX,bce-cdn.cn,CN
 HOST-SUFFIX,bce-cdn.com,CN
 HOST-SUFFIX,bce-cdn.net,CN
 HOST-SUFFIX,bcebos.com,CN
+HOST-SUFFIX,bcehost.com,CN
 HOST-SUFFIX,bcelive.com,CN
 HOST-SUFFIX,bdcloudapi.com,CN
 HOST-SUFFIX,bdimg.com,CN
@@ -4055,6 +4079,7 @@ HOST-SUFFIX,bdydns.cn,CN
 HOST-SUFFIX,bdydns.com,CN
 HOST-SUFFIX,bdydns.net,CN
 HOST-SUFFIX,chuanke.com,CN
+HOST-SUFFIX,cysuo.com,CN
 HOST-SUFFIX,dlnel.com,CN
 HOST-SUFFIX,dlnel.org,CN
 HOST-SUFFIX,duapp.com,CN
@@ -5315,6 +5340,7 @@ HOST-SUFFIX,kantianqi.net,CN
 HOST-SUFFIX,kanzhun.com,CN
 HOST-SUFFIX,kaopu001.com,CN
 HOST-SUFFIX,kcttpa.com,CN
+HOST-SUFFIX,kdgalaxy.com,CN
 HOST-SUFFIX,kejet.net,CN
 HOST-SUFFIX,keyoo.com,CN
 HOST-SUFFIX,kimiss.com,CN
@@ -5762,6 +5788,7 @@ HOST-SUFFIX,yingjia360.com,CN
 HOST-SUFFIX,yinhang123.net,CN
 HOST-SUFFIX,yinyuetai.com,CN
 HOST-SUFFIX,yinzhaowang.com,CN
+HOST-SUFFIX,yiqiaigc.com,CN
 HOST-SUFFIX,yiqifa.com,CN
 HOST-SUFFIX,yiqifa.org,CN
 HOST-SUFFIX,yitaifang.com,CN

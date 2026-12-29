@@ -21,9 +21,7 @@ HOST,stats.dahlmessenger.com,CATEGORY-COMPANIES@TELEMETRY
 HOST,stats.dev.telega.info,CATEGORY-COMPANIES@TELEMETRY
 HOST,stats.rustore.ru,CATEGORY-COMPANIES@TELEMETRY
 HOST,stats.telega.info,CATEGORY-COMPANIES@TELEMETRY
-HOST-SUFFIX,in.applicationinsights.azure.com,CATEGORY-COMPANIES@TELEMETRY
-HOST,dc.applicationinsights.azure.com,CATEGORY-COMPANIES@TELEMETRY
-HOST,live.applicationinsights.azure.com,CATEGORY-COMPANIES@TELEMETRY
+HOST-SUFFIX,applicationinsights.azure.com,CATEGORY-COMPANIES@TELEMETRY
 HOST,copilot-telemetry-service.githubusercontent.com,CATEGORY-COMPANIES@TELEMETRY
 HOST,copilot-telemetry.githubusercontent.com,CATEGORY-COMPANIES@TELEMETRY
 HOST-SUFFIX,cafe.github.com,CATEGORY-COMPANIES@TELEMETRY

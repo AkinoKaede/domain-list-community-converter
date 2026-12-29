@@ -12,6 +12,7 @@ HOST,cdn-cn3.apple-mapkit.com,CATEGORY-DEV@CN
 HOST,cdn-cn4.apple-mapkit.com,CATEGORY-DEV@CN
 HOST-SUFFIX,researchkit.cn,CATEGORY-DEV@CN
 HOST-SUFFIX,researchkit.com.cn,CATEGORY-DEV@CN
+HOST-SUFFIX,azurecr.cn,CATEGORY-DEV@CN
 HOST,crashlyticsreports-pa.googleapis.com,CATEGORY-DEV@CN
 HOST,firebase-settings.crashlytics.com,CATEGORY-DEV@CN
 HOST,update.crashlytics.com,CATEGORY-DEV@CN

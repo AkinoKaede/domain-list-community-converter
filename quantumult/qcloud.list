@@ -168,6 +168,7 @@ HOST-SUFFIX,tencentcloud-aiot.com,QCLOUD
 HOST-SUFFIX,tencentcloudapi.com,QCLOUD
 HOST-SUFFIX,tencentcloudclub.com,QCLOUD
 HOST-SUFFIX,tencentcloudcr.com,QCLOUD
+HOST-SUFFIX,tencentcloudmaas.com,QCLOUD
 HOST-SUFFIX,tencentcloudmarket.com,QCLOUD
 HOST-SUFFIX,tencentcloudns.com,QCLOUD
 HOST-SUFFIX,tencentcloudsec.com,QCLOUD
@@ -186,6 +187,7 @@ HOST-SUFFIX,tencenteiam.com,QCLOUD
 HOST-SUFFIX,tencentelasticsearch.com,QCLOUD
 HOST-SUFFIX,tencentid.com,QCLOUD
 HOST-SUFFIX,tencentidentity.com,QCLOUD
+HOST-SUFFIX,tencentmaas.com,QCLOUD
 HOST-SUFFIX,tencentproxy.com,QCLOUD
 HOST-SUFFIX,tencentrio.com,QCLOUD
 HOST-SUFFIX,tencenttid.com,QCLOUD

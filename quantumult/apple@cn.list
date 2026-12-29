@@ -143,6 +143,7 @@ HOST,amp-api.apps.apple.com,APPLE@CN
 HOST,api-edge.apps.apple.com,APPLE@CN
 HOST,communities.apple.com,APPLE@CN
 HOST,configuration.ls.apple.com,APPLE@CN
+HOST,device-config.pcms.apple.com,APPLE@CN
 HOST,discussionschinese.apple.com,APPLE@CN
 HOST,fides-pol.apple.com,APPLE@CN
 HOST,gspe12-cn-ssl.ls.apple.com,APPLE@CN

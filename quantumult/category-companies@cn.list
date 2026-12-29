@@ -329,6 +329,7 @@ HOST,amp-api.apps.apple.com,CATEGORY-COMPANIES@CN
 HOST,api-edge.apps.apple.com,CATEGORY-COMPANIES@CN
 HOST,communities.apple.com,CATEGORY-COMPANIES@CN
 HOST,configuration.ls.apple.com,CATEGORY-COMPANIES@CN
+HOST,device-config.pcms.apple.com,CATEGORY-COMPANIES@CN
 HOST,discussionschinese.apple.com,CATEGORY-COMPANIES@CN
 HOST,fides-pol.apple.com,CATEGORY-COMPANIES@CN
 HOST,gspe12-cn-ssl.ls.apple.com,CATEGORY-COMPANIES@CN

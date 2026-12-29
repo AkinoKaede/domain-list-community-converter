@@ -1544,6 +1544,7 @@ HOST,amp-api.apps.apple.com,APPLE
 HOST,api-edge.apps.apple.com,APPLE
 HOST,communities.apple.com,APPLE
 HOST,configuration.ls.apple.com,APPLE
+HOST,device-config.pcms.apple.com,APPLE
 HOST,discussionschinese.apple.com,APPLE
 HOST,fides-pol.apple.com,APPLE
 HOST,gspe12-cn-ssl.ls.apple.com,APPLE

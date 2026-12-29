@@ -1,6 +1,4 @@
-HOST-SUFFIX,in.applicationinsights.azure.com,MICROSOFT@TELEMETRY
-HOST,dc.applicationinsights.azure.com,MICROSOFT@TELEMETRY
-HOST,live.applicationinsights.azure.com,MICROSOFT@TELEMETRY
+HOST-SUFFIX,applicationinsights.azure.com,MICROSOFT@TELEMETRY
 HOST,copilot-telemetry-service.githubusercontent.com,MICROSOFT@TELEMETRY
 HOST,copilot-telemetry.githubusercontent.com,MICROSOFT@TELEMETRY
 HOST-SUFFIX,cafe.github.com,MICROSOFT@TELEMETRY

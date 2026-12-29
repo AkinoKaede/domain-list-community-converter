@@ -510,6 +510,7 @@ DOMAIN-SUFFIX,ugdtimg.com
 DOMAIN-SUFFIX,wit.qq.com
 DOMAIN-SUFFIX,tdsdk.cpatrk.net
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
 DOMAIN-SUFFIX,cdp.cloud.unity3d.com
@@ -707,8 +708,6 @@ DOMAIN-SUFFIX,nelreports.net
 DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN,sentry.mindbox.ru
 DOMAIN,sentry.popmechanic.ru
-DOMAIN-SUFFIX,browser.events.data.msn.cn
-DOMAIN-SUFFIX,browser.events.data.msn.com
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,crash.163.com
 DOMAIN-SUFFIX,crashlytics.163.com

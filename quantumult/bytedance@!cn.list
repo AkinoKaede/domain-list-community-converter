@@ -52,4 +52,6 @@ HOST-SUFFIX,ibytedtos.com,BYTEDANCE@!CN
 HOST-SUFFIX,ibyteimg.com,BYTEDANCE@!CN
 HOST,bytedance.map.fastly.net,BYTEDANCE@!CN
 HOST-SUFFIX,capcut.com,BYTEDANCE@!CN
+HOST-SUFFIX,capcutapi.com,BYTEDANCE@!CN
 HOST-SUFFIX,capcutcdn-us.com,BYTEDANCE@!CN
+HOST-SUFFIX,capcutstatic.com,BYTEDANCE@!CN

@@ -517,6 +517,7 @@ DOMAIN-SUFFIX,ugdtimg.com
 DOMAIN-SUFFIX,wit.qq.com
 DOMAIN-SUFFIX,tdsdk.cpatrk.net
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
 DOMAIN-SUFFIX,cdp.cloud.unity3d.com
@@ -769,9 +770,6 @@ DOMAIN-SUFFIX,regionconfig.eu.amplitude.com
 DOMAIN-SUFFIX,sr-client-cfg.amplitude.com
 DOMAIN-SUFFIX,sr-client-cfg.eu.amplitude.com
 DOMAIN,stats.avito.ru
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,fclog.baidu.com
 DOMAIN-SUFFIX,pimlog.baidu.com
 DOMAIN-SUFFIX,applogcdn.com
@@ -804,10 +802,6 @@ DOMAIN,rtlog3-applog-hl.fqnovel.com
 DOMAIN,rtlog3-applog.fqnovel.com
 DOMAIN,rtlog5-applog-hl.fqnovel.com
 DOMAIN,rtlog5-applog.fqnovel.com
-DOMAIN-SUFFIX,cafe.github.com
-DOMAIN-SUFFIX,collector.github.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN,sentry.hetzner.company
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
@@ -839,15 +833,11 @@ DOMAIN-SUFFIX,aria.ms
 DOMAIN-SUFFIX,data.microsoft.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
 DOMAIN-SUFFIX,nelreports.net
-DOMAIN,dc.services.visualstudio.com
-DOMAIN,rt.services.visualstudio.com
 DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN,sentry.mindbox.ru
 DOMAIN,sentry.popmechanic.ru
 DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN,incoming-telemetry.thunderbird.net
-DOMAIN-SUFFIX,browser.events.data.msn.cn
-DOMAIN-SUFFIX,browser.events.data.msn.com
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,crash.163.com
 DOMAIN-SUFFIX,crashlytics.163.com

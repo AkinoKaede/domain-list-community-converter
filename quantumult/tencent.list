@@ -168,6 +168,7 @@ HOST-SUFFIX,tencentcloud-aiot.com,TENCENT
 HOST-SUFFIX,tencentcloudapi.com,TENCENT
 HOST-SUFFIX,tencentcloudclub.com,TENCENT
 HOST-SUFFIX,tencentcloudcr.com,TENCENT
+HOST-SUFFIX,tencentcloudmaas.com,TENCENT
 HOST-SUFFIX,tencentcloudmarket.com,TENCENT
 HOST-SUFFIX,tencentcloudns.com,TENCENT
 HOST-SUFFIX,tencentcloudsec.com,TENCENT
@@ -186,6 +187,7 @@ HOST-SUFFIX,tencenteiam.com,TENCENT
 HOST-SUFFIX,tencentelasticsearch.com,TENCENT
 HOST-SUFFIX,tencentid.com,TENCENT
 HOST-SUFFIX,tencentidentity.com,TENCENT
+HOST-SUFFIX,tencentmaas.com,TENCENT
 HOST-SUFFIX,tencentproxy.com,TENCENT
 HOST-SUFFIX,tencentrio.com,TENCENT
 HOST-SUFFIX,tencenttid.com,TENCENT

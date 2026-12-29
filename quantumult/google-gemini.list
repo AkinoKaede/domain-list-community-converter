@@ -29,6 +29,7 @@ HOST,appsgenaiserver-pa.clients.google.com,GOOGLE-GEMINI
 HOST,appsgenaiserver-pa.clients6.google.com,GOOGLE-GEMINI
 HOST,appsgenaiserver-pa.googleapis.com,GOOGLE-GEMINI
 HOST-SUFFIX,g.ai,GOOGLE-GEMINI
+HOST-SUFFIX,google.ai,GOOGLE-GEMINI
 HOST,cloudaicompanion.googleapis.com,GOOGLE-GEMINI
 HOST,cloudcode-pa.googleapis.com,GOOGLE-GEMINI
 HOST,daily-cloudcode-pa.googleapis.com,GOOGLE-GEMINI
@@ -58,4 +59,6 @@ HOST-SUFFIX,labs.google.com,GOOGLE-GEMINI
 HOST,aisandbox-pa.googleapis.com,GOOGLE-GEMINI
 HOST-SUFFIX,opal.google,GOOGLE-GEMINI
 HOST-SUFFIX,opal.google.com,GOOGLE-GEMINI
+HOST-SUFFIX,stitch.google.com,GOOGLE-GEMINI
 HOST-SUFFIX,stitch.withgoogle.com,GOOGLE-GEMINI
+HOST,stitch.googleapis.com,GOOGLE-GEMINI

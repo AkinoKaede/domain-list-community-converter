@@ -440,6 +440,7 @@ HOST,cdn-cn3.apple-mapkit.com,GEOLOCATION-!CN@CN
 HOST,cdn-cn4.apple-mapkit.com,GEOLOCATION-!CN@CN
 HOST-SUFFIX,researchkit.cn,GEOLOCATION-!CN@CN
 HOST-SUFFIX,researchkit.com.cn,GEOLOCATION-!CN@CN
+HOST-SUFFIX,azurecr.cn,GEOLOCATION-!CN@CN
 HOST,crashlyticsreports-pa.googleapis.com,GEOLOCATION-!CN@CN
 HOST,firebase-settings.crashlytics.com,GEOLOCATION-!CN@CN
 HOST,update.crashlytics.com,GEOLOCATION-!CN@CN
@@ -683,6 +684,7 @@ HOST,amp-api.apps.apple.com,GEOLOCATION-!CN@CN
 HOST,api-edge.apps.apple.com,GEOLOCATION-!CN@CN
 HOST,communities.apple.com,GEOLOCATION-!CN@CN
 HOST,configuration.ls.apple.com,GEOLOCATION-!CN@CN
+HOST,device-config.pcms.apple.com,GEOLOCATION-!CN@CN
 HOST,discussionschinese.apple.com,GEOLOCATION-!CN@CN
 HOST,fides-pol.apple.com,GEOLOCATION-!CN@CN
 HOST,gspe12-cn-ssl.ls.apple.com,GEOLOCATION-!CN@CN
