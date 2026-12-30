@@ -25,6 +25,8 @@ DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN,sentry.ppy.sh
 DOMAIN,disney.my.sentry.io
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN,o4504926511693824.ingest.sentry.io
 DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN,o30969.ingest.us.sentry.io
@@ -42,6 +44,8 @@ DOMAIN,rt.services.visualstudio.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,perf.cloud.unity3d.com
 DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN-SUFFIX,metrics.duolingo.com

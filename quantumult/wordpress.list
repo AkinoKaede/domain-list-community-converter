@@ -8,3 +8,5 @@ HOST-SUFFIX,wordpress.tv,WORDPRESS
 HOST-SUFFIX,wp-themes.com,WORDPRESS
 HOST-SUFFIX,wp.com,WORDPRESS
 HOST-SUFFIX,wpvip.com,WORDPRESS
+HOST,stats.wordpress.com,WORDPRESS
+HOST,stats.wp.com,WORDPRESS

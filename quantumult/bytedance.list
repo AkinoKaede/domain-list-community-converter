@@ -296,6 +296,10 @@ HOST,roovza-launches.appsflyersdk.com,BYTEDANCE
 HOST,roovza.inapps.appsflyersdk.com,BYTEDANCE
 HOST,roovza.launches.appsflyersdk.com,BYTEDANCE
 HOST,roovza.skadsdk.appsflyersdk.com,BYTEDANCE
+HOST-SUFFIX,ads-api.tiktok.com,BYTEDANCE
+HOST-SUFFIX,ads-sg.tiktok.com,BYTEDANCE
+HOST-SUFFIX,ads.tiktok.com,BYTEDANCE
+HOST-SUFFIX,analytics-sg.tiktok.com,BYTEDANCE
 HOST-SUFFIX,analytics.tiktok.com,BYTEDANCE
 HOST-SUFFIX,doudou.com,BYTEDANCE
 HOST-SUFFIX,marscode.cn,BYTEDANCE

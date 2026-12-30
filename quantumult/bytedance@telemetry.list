@@ -6,6 +6,8 @@ HOST,rtlog3-applog-hl.fqnovel.com,BYTEDANCE@TELEMETRY
 HOST,rtlog3-applog.fqnovel.com,BYTEDANCE@TELEMETRY
 HOST,rtlog5-applog-hl.fqnovel.com,BYTEDANCE@TELEMETRY
 HOST,rtlog5-applog.fqnovel.com,BYTEDANCE@TELEMETRY
+HOST-SUFFIX,analytics-sg.tiktok.com,BYTEDANCE@TELEMETRY
+HOST-SUFFIX,analytics.tiktok.com,BYTEDANCE@TELEMETRY
 HOST-SUFFIX,volceapplog.com,BYTEDANCE@TELEMETRY
 HOST-SUFFIX,applogcdn.com,BYTEDANCE@TELEMETRY
 HOST-SUFFIX,extlog.snssdk.com,BYTEDANCE@TELEMETRY

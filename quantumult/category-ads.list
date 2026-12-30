@@ -517,6 +517,7 @@ HOST-SUFFIX,ugdtimg.com,CATEGORY-ADS
 HOST-SUFFIX,wit.qq.com,CATEGORY-ADS
 HOST-SUFFIX,tdsdk.cpatrk.net,CATEGORY-ADS
 HOST-SUFFIX,ads-twitter.com,CATEGORY-ADS
+HOST,ads-api.twitter.com,CATEGORY-ADS
 HOST,o30969.ingest.us.sentry.io,CATEGORY-ADS
 HOST-SUFFIX,analytics.cloud.unity3d.com,CATEGORY-ADS
 HOST-SUFFIX,config.uca.cloud.unity3d.com,CATEGORY-ADS
@@ -667,7 +668,6 @@ HOST-SUFFIX,realsrv.com,CATEGORY-ADS
 HOST-SUFFIX,s4yxaqyq95.com,CATEGORY-ADS
 HOST-SUFFIX,shhs-ydd8x2.yjrmss.cn,CATEGORY-ADS
 HOST-SUFFIX,ssp.api.tappx.com,CATEGORY-ADS
-HOST-SUFFIX,static.hotjar.com,CATEGORY-ADS
 HOST-SUFFIX,static.javhd.com,CATEGORY-ADS
 HOST-SUFFIX,tm-banners.gamingadult.com,CATEGORY-ADS
 HOST-SUFFIX,trafficfactory.biz,CATEGORY-ADS
@@ -681,7 +681,6 @@ HOST-SUFFIX,click.ali213.net,CATEGORY-ADS
 HOST-SUFFIX,pbmp.ali213.net,CATEGORY-ADS
 HOST-SUFFIX,applovin.com,CATEGORY-ADS
 HOST-SUFFIX,applvn.com,CATEGORY-ADS
-HOST-SUFFIX,appsflyersdk.com,CATEGORY-ADS
 HOST-SUFFIX,mlog.hiido.com,CATEGORY-ADS
 HOST-SUFFIX,ylog.hiido.com,CATEGORY-ADS
 HOST-SUFFIX,ad.hpplay.cn,CATEGORY-ADS

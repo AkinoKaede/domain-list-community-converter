@@ -10,7 +10,6 @@ HOST-SUFFIX,twitpic.com,X
 HOST-SUFFIX,twitter.biz,X
 HOST-SUFFIX,twitter.com,X
 HOST-SUFFIX,twitter.jp,X
-HOST-SUFFIX,twitter.map.fastly.net,X
 HOST-SUFFIX,twittercommunity.com,X
 HOST-SUFFIX,twitterflightschool.com,X
 HOST-SUFFIX,twitterinc.com,X
@@ -22,6 +21,8 @@ HOST-SUFFIX,twttr.net,X
 HOST-SUFFIX,twvid.com,X
 HOST-SUFFIX,vine.co,X
 HOST-SUFFIX,x.com,X
+HOST-SUFFIX,twitter.map.fastly.net,X
+HOST,ads-api.twitter.com,X
 HOST,o30969.ingest.us.sentry.io,X
 HOST-SUFFIX,grok.com,X
 HOST-SUFFIX,grok.x.com,X

@@ -37,4 +37,8 @@ HOST,roovza-launches.appsflyersdk.com,TIKTOK@!CN
 HOST,roovza.inapps.appsflyersdk.com,TIKTOK@!CN
 HOST,roovza.launches.appsflyersdk.com,TIKTOK@!CN
 HOST,roovza.skadsdk.appsflyersdk.com,TIKTOK@!CN
+HOST-SUFFIX,ads-api.tiktok.com,TIKTOK@!CN
+HOST-SUFFIX,ads-sg.tiktok.com,TIKTOK@!CN
+HOST-SUFFIX,ads.tiktok.com,TIKTOK@!CN
+HOST-SUFFIX,analytics-sg.tiktok.com,TIKTOK@!CN
 HOST-SUFFIX,analytics.tiktok.com,TIKTOK@!CN

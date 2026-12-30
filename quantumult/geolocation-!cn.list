@@ -1919,6 +1919,7 @@ HOST-SUFFIX,unicreditbank.ru,GEOLOCATION-!CN
 HOST-SUFFIX,pochtabank.ru,GEOLOCATION-!CN
 HOST-SUFFIX,rncb.ru,GEOLOCATION-!CN
 HOST-SUFFIX,sbpvtb.ru,GEOLOCATION-!CN
+HOST-SUFFIX,vneshtbank.ru,GEOLOCATION-!CN
 HOST-SUFFIX,vtb-direct.com,GEOLOCATION-!CN
 HOST-SUFFIX,vtb-grants.fut.ru,GEOLOCATION-!CN
 HOST-SUFFIX,vtb.com,GEOLOCATION-!CN
@@ -7151,6 +7152,7 @@ HOST-SUFFIX,hbo.com.edgesuite.net,GEOLOCATION-!CN
 HOST-SUFFIX,hbo.map.fastly.net,GEOLOCATION-!CN
 HOST-SUFFIX,hbomax-images.warnermediacdn.com,GEOLOCATION-!CN
 HOST-SUFFIX,hbomaxdash.s.llnwi.net,GEOLOCATION-!CN
+HOST,d1mgq2hv32qvw2.cloudfront.net,GEOLOCATION-!CN
 HOST-SUFFIX,imdb,GEOLOCATION-!CN
 HOST-SUFFIX,boxofficemojo.com,GEOLOCATION-!CN
 HOST-SUFFIX,imdb.com,GEOLOCATION-!CN
@@ -7539,6 +7541,10 @@ HOST,roovza-launches.appsflyersdk.com,GEOLOCATION-!CN
 HOST,roovza.inapps.appsflyersdk.com,GEOLOCATION-!CN
 HOST,roovza.launches.appsflyersdk.com,GEOLOCATION-!CN
 HOST,roovza.skadsdk.appsflyersdk.com,GEOLOCATION-!CN
+HOST-SUFFIX,ads-api.tiktok.com,GEOLOCATION-!CN
+HOST-SUFFIX,ads-sg.tiktok.com,GEOLOCATION-!CN
+HOST-SUFFIX,ads.tiktok.com,GEOLOCATION-!CN
+HOST-SUFFIX,analytics-sg.tiktok.com,GEOLOCATION-!CN
 HOST-SUFFIX,analytics.tiktok.com,GEOLOCATION-!CN
 HOST-SUFFIX,themoviedb.org,GEOLOCATION-!CN
 HOST-SUFFIX,tmdb.org,GEOLOCATION-!CN
@@ -8659,7 +8665,6 @@ HOST-SUFFIX,twitpic.com,GEOLOCATION-!CN
 HOST-SUFFIX,twitter.biz,GEOLOCATION-!CN
 HOST-SUFFIX,twitter.com,GEOLOCATION-!CN
 HOST-SUFFIX,twitter.jp,GEOLOCATION-!CN
-HOST-SUFFIX,twitter.map.fastly.net,GEOLOCATION-!CN
 HOST-SUFFIX,twittercommunity.com,GEOLOCATION-!CN
 HOST-SUFFIX,twitterflightschool.com,GEOLOCATION-!CN
 HOST-SUFFIX,twitterinc.com,GEOLOCATION-!CN
@@ -8671,6 +8676,8 @@ HOST-SUFFIX,twttr.net,GEOLOCATION-!CN
 HOST-SUFFIX,twvid.com,GEOLOCATION-!CN
 HOST-SUFFIX,vine.co,GEOLOCATION-!CN
 HOST-SUFFIX,x.com,GEOLOCATION-!CN
+HOST-SUFFIX,twitter.map.fastly.net,GEOLOCATION-!CN
+HOST,ads-api.twitter.com,GEOLOCATION-!CN
 HOST,o30969.ingest.us.sentry.io,GEOLOCATION-!CN
 HOST-SUFFIX,mvk.com,GEOLOCATION-!CN
 HOST-SUFFIX,vk.cc,GEOLOCATION-!CN
@@ -18225,6 +18232,8 @@ HOST-SUFFIX,wordpress.tv,GEOLOCATION-!CN
 HOST-SUFFIX,wp-themes.com,GEOLOCATION-!CN
 HOST-SUFFIX,wp.com,GEOLOCATION-!CN
 HOST-SUFFIX,wpvip.com,GEOLOCATION-!CN
+HOST,stats.wordpress.com,GEOLOCATION-!CN
+HOST,stats.wp.com,GEOLOCATION-!CN
 HOST-SUFFIX,adventofcode.com,GEOLOCATION-!CN
 HOST-SUFFIX,almalinux.org,GEOLOCATION-!CN
 HOST-SUFFIX,alpinelinux.org,GEOLOCATION-!CN

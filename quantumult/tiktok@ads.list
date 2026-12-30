@@ -1,1 +1,3 @@
-HOST-SUFFIX,analytics.tiktok.com,TIKTOK@ADS
+HOST-SUFFIX,ads-api.tiktok.com,TIKTOK@ADS
+HOST-SUFFIX,ads-sg.tiktok.com,TIKTOK@ADS
+HOST-SUFFIX,ads.tiktok.com,TIKTOK@ADS

@@ -44,6 +44,10 @@ HOST,roovza-launches.appsflyersdk.com,BYTEDANCE@!CN
 HOST,roovza.inapps.appsflyersdk.com,BYTEDANCE@!CN
 HOST,roovza.launches.appsflyersdk.com,BYTEDANCE@!CN
 HOST,roovza.skadsdk.appsflyersdk.com,BYTEDANCE@!CN
+HOST-SUFFIX,ads-api.tiktok.com,BYTEDANCE@!CN
+HOST-SUFFIX,ads-sg.tiktok.com,BYTEDANCE@!CN
+HOST-SUFFIX,ads.tiktok.com,BYTEDANCE@!CN
+HOST-SUFFIX,analytics-sg.tiktok.com,BYTEDANCE@!CN
 HOST-SUFFIX,analytics.tiktok.com,BYTEDANCE@!CN
 HOST-SUFFIX,byteglb.com,BYTEDANCE@!CN
 HOST-SUFFIX,byteoversea.com,BYTEDANCE@!CN

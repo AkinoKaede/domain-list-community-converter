@@ -12,3 +12,5 @@ HOST,rt.services.visualstudio.com,CATEGORY-DEV@TELEMETRY
 HOST-SUFFIX,analytics.cloud.unity3d.com,CATEGORY-DEV@TELEMETRY
 HOST-SUFFIX,perf.cloud.unity3d.com,CATEGORY-DEV@TELEMETRY
 HOST-SUFFIX,perf-events.cloud.unity3d.com,CATEGORY-DEV@TELEMETRY
+HOST,stats.wordpress.com,CATEGORY-DEV@TELEMETRY
+HOST,stats.wp.com,CATEGORY-DEV@TELEMETRY

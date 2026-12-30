@@ -923,6 +923,10 @@ HOST,roovza-launches.appsflyersdk.com,CATEGORY-CN-EXPAT
 HOST,roovza.inapps.appsflyersdk.com,CATEGORY-CN-EXPAT
 HOST,roovza.launches.appsflyersdk.com,CATEGORY-CN-EXPAT
 HOST,roovza.skadsdk.appsflyersdk.com,CATEGORY-CN-EXPAT
+HOST-SUFFIX,ads-api.tiktok.com,CATEGORY-CN-EXPAT
+HOST-SUFFIX,ads-sg.tiktok.com,CATEGORY-CN-EXPAT
+HOST-SUFFIX,ads.tiktok.com,CATEGORY-CN-EXPAT
+HOST-SUFFIX,analytics-sg.tiktok.com,CATEGORY-CN-EXPAT
 HOST-SUFFIX,analytics.tiktok.com,CATEGORY-CN-EXPAT
 HOST-SUFFIX,doudou.com,CATEGORY-CN-EXPAT
 HOST-SUFFIX,marscode.cn,CATEGORY-CN-EXPAT

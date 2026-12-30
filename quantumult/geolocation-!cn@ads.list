@@ -60,7 +60,9 @@ HOST-SUFFIX,ads-pixiv.net,GEOLOCATION-!CN@ADS
 HOST,adeventtracker.spotify.com,GEOLOCATION-!CN@ADS
 HOST,adstudio-assets.scdn.co,GEOLOCATION-!CN@ADS
 HOST,bloodhound.spotify.com,GEOLOCATION-!CN@ADS
-HOST-SUFFIX,analytics.tiktok.com,GEOLOCATION-!CN@ADS
+HOST-SUFFIX,ads-api.tiktok.com,GEOLOCATION-!CN@ADS
+HOST-SUFFIX,ads-sg.tiktok.com,GEOLOCATION-!CN@ADS
+HOST-SUFFIX,ads.tiktok.com,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,ads.youtube.com,GEOLOCATION-!CN@ADS
 HOST,o4504926511693824.ingest.sentry.io,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,log.dzen.ru,GEOLOCATION-!CN@ADS
@@ -71,6 +73,7 @@ HOST-SUFFIX,pixel.facebook.com,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,graph.instagram.com,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,graph-fallback.instagram.com,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,ads-twitter.com,GEOLOCATION-!CN@ADS
+HOST,ads-api.twitter.com,GEOLOCATION-!CN@ADS
 HOST,o30969.ingest.us.sentry.io,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,adv.vk.com,GEOLOCATION-!CN@ADS
 HOST-SUFFIX,analytics.vk.com,GEOLOCATION-!CN@ADS
