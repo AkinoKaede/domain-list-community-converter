@@ -834,6 +834,7 @@ HOST-SUFFIX,googleearth.com,ALPHABET
 HOST-SUFFIX,googlefiber.com,ALPHABET
 HOST-SUFFIX,googlefiber.net,ALPHABET
 HOST-SUFFIX,googlefinland.com,ALPHABET
+HOST-SUFFIX,googlegroups.com,ALPHABET
 HOST-SUFFIX,googlemail.com,ALPHABET
 HOST-SUFFIX,googlemaps.com,ALPHABET
 HOST-SUFFIX,googlepagecreator.com,ALPHABET
@@ -997,6 +998,7 @@ HOST-SUFFIX,2mdn-cn.net,ALPHABET
 HOST-SUFFIX,2mdn.net,ALPHABET
 HOST-SUFFIX,admob-cn.com,ALPHABET
 HOST-SUFFIX,admob.com,ALPHABET
+HOST-SUFFIX,adsbygoogle.com,ALPHABET
 HOST-SUFFIX,adsense.com,ALPHABET
 HOST-SUFFIX,adsensecustomsearchads.com,ALPHABET
 HOST-SUFFIX,adsenseformobileapps.com,ALPHABET
