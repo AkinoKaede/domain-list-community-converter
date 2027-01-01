@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,unionpayintl.cn
 DOMAIN-SUFFIX,unionpayintl.com
 DOMAIN-SUFFIX,95508.com
 DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
 DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,bankcomm.com
 DOMAIN-SUFFIX,bankofbeijing.com.cn
@@ -30,11 +31,16 @@ DOMAIN-SUFFIX,cgbchina.com.cn
 DOMAIN-SUFFIX,cib.com.cn
 DOMAIN-SUFFIX,citibank.com.cn
 DOMAIN-SUFFIX,cmbc.com.cn
+DOMAIN-SUFFIX,crbank.com.cn
+DOMAIN-SUFFIX,hsbank.com.cn
 DOMAIN-SUFFIX,hxb.com.cn
 DOMAIN-SUFFIX,ibangbank.com
+DOMAIN-SUFFIX,jsbchina.cn
+DOMAIN-SUFFIX,nbcb.com.cn
 DOMAIN-SUFFIX,njcb.com.cn
 DOMAIN-SUFFIX,psbc.com
 DOMAIN-SUFFIX,spdb.com.cn
+DOMAIN-SUFFIX,suzhoubank.com
 DOMAIN-SUFFIX,whccb.com
 DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,shrbank.com

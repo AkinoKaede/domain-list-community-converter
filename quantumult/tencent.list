@@ -582,6 +582,7 @@ HOST-SUFFIX,iot-tencent.com,TENCENT
 HOST-SUFFIX,myapp.com,TENCENT
 HOST-SUFFIX,qlivecdn.com,TENCENT
 HOST-SUFFIX,qlogo.cn,TENCENT
+HOST-SUFFIX,qmail.com,TENCENT
 HOST-SUFFIX,qpic.cn,TENCENT
 HOST-SUFFIX,qq.cn.com,TENCENT
 HOST-SUFFIX,qq.com,TENCENT
@@ -590,6 +591,7 @@ HOST-SUFFIX,qq.wang,TENCENT
 HOST-SUFFIX,qqmail.com,TENCENT
 HOST-SUFFIX,qzone.com,TENCENT
 HOST-SUFFIX,rtx.com.cn,TENCENT
+HOST-SUFFIX,rtxapp.com,TENCENT
 HOST-SUFFIX,servicewechat.com,TENCENT
 HOST-SUFFIX,tencent.cn,TENCENT
 HOST-SUFFIX,tencent.co.id,TENCENT
@@ -599,7 +601,10 @@ HOST-SUFFIX,tencent.com.hk,TENCENT
 HOST-SUFFIX,tencent.net,TENCENT
 HOST-SUFFIX,tencent.net.cn,TENCENT
 HOST-SUFFIX,tencentads.com,TENCENT
+HOST-SUFFIX,tencentmeeting.cn,TENCENT
+HOST-SUFFIX,tencentmeeting.com,TENCENT
 HOST-SUFFIX,tencentmiying.com,TENCENT
+HOST-SUFFIX,tencentsuite.com,TENCENT
 HOST-SUFFIX,tengmed.com,TENCENT
 HOST-SUFFIX,tenpay.com,TENCENT
 HOST-SUFFIX,tenpayglobal.com,TENCENT
@@ -613,6 +618,7 @@ HOST-SUFFIX,weiyun.com,TENCENT
 HOST-SUFFIX,wxcloudrun.com,TENCENT
 HOST-SUFFIX,wxgateway.com,TENCENT
 HOST-SUFFIX,wxlivecdn.com,TENCENT
+HOST-SUFFIX,wxworklive.com,TENCENT
 HOST-SUFFIX,mmbizurl.cn,TENCENT
 HOST-SUFFIX,url.cn,TENCENT
 HOST-SUFFIX,wxaurl.cn,TENCENT
